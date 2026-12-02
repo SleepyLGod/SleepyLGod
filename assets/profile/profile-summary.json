@@ -1,12 +1,8 @@
 {
   "version": 2,
   "username": "SleepyLGod",
-  "captured_at": "2026-12-01T11:08:23Z",
+  "captured_at": "2026-12-02T17:47:47Z",
   "recent_days": [
-    {
-      "date": "2026-11-02",
-      "contributionCount": 9
-    },
     {
       "date": "2026-11-03",
       "contributionCount": 28
@@ -117,10 +113,14 @@
     },
     {
       "date": "2026-11-30",
-      "contributionCount": 1
+      "contributionCount": 0
     },
     {
       "date": "2026-12-01",
+      "contributionCount": 1
+    },
+    {
+      "date": "2026-12-02",
       "contributionCount": 1
     }
   ],
