@@ -1,12 +1,8 @@
 {
   "version": 2,
   "username": "SleepyLGod",
-  "captured_at": "2026-12-25T02:44:30Z",
+  "captured_at": "2026-12-26T02:34:56Z",
   "recent_days": [
-    {
-      "date": "2026-11-26",
-      "contributionCount": 0
-    },
     {
       "date": "2026-11-27",
       "contributionCount": 0
@@ -117,11 +113,15 @@
     },
     {
       "date": "2026-12-24",
-      "contributionCount": 23
+      "contributionCount": 25
     },
     {
       "date": "2026-12-25",
-      "contributionCount": 3
+      "contributionCount": 10
+    },
+    {
+      "date": "2026-12-26",
+      "contributionCount": 0
     }
   ],
   "recent_source": "https://api.github.com/graphql",
