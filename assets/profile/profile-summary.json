@@ -1,12 +1,8 @@
 {
   "version": 2,
   "username": "SleepyLGod",
-  "captured_at": "2026-12-26T02:34:56Z",
+  "captured_at": "2026-12-27T01:50:45Z",
   "recent_days": [
-    {
-      "date": "2026-11-27",
-      "contributionCount": 0
-    },
     {
       "date": "2026-11-28",
       "contributionCount": 0
@@ -121,7 +117,11 @@
     },
     {
       "date": "2026-12-26",
-      "contributionCount": 0
+      "contributionCount": 40
+    },
+    {
+      "date": "2026-12-27",
+      "contributionCount": 9
     }
   ],
   "recent_source": "https://api.github.com/graphql",
@@ -190,7 +190,7 @@
     {
       "name": "jinyong-fiction-craft-skill",
       "stars": 0,
-      "language": null
+      "language": "Python"
     },
     {
       "name": "mini-oft-llm",
